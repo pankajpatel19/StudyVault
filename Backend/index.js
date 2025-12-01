@@ -37,6 +37,7 @@ io.on("connection", (socket) => {
     console.log("🔴 Admin disconnected:", socket.id);
   });
 });
+//Paths
 // -----------------------------------------------
 app.use("/api/user", userRoutes);
 app.use("/api/notes", noteRoutes);
