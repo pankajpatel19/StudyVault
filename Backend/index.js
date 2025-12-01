@@ -38,6 +38,8 @@ io.on("connection", (socket) => {
   });
 });
 //Paths
+
+//Routes
 // -----------------------------------------------
 app.use("/api/user", userRoutes);
 app.use("/api/notes", noteRoutes);
