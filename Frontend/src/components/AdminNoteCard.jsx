@@ -64,7 +64,7 @@ const AdminNoteCard = ({ filteredNotes }) => {
                     className="w-full mt-5 flex items-center justify-center gap-2 bg-red-50 hover:bg-red-100 text-red-600 hover:text-red-700 px-4 py-2.5 rounded-lg font-semibold transition-all duration-300 border border-red-200 hover:border-red-300"
                   >
                     <Trash2 className="w-4 h-4" />
-                    Delete Subject
+                    Delete Subject...
                   </button>
                 }
               </div>
